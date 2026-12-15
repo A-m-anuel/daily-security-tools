@@ -1,0 +1,20 @@
+# Daily Security Tools
+
+Small, focused defensive security tools, one per day. Each one targets a current security gap, runs from the command line, ships with tests and can be used as a CI gate.
+
+| No. | Tool | Gap addressed | Category | Date |
+|---|---|---|---|---|
+| 001 | [ci-log-decode](tools/001-ci-log-decode/) | Log masking misses secrets that are printed in encoded form | CI/CD and secrets | 2026-12-15 |
+
+## Usage
+
+Every tool lives in its own folder with a README. Run its tests from that folder:
+
+```bash
+cd tools/001-ci-log-decode
+python3 -m pytest -q
+```
+
+## License
+
+[MIT](LICENSE)
