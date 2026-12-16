@@ -1,0 +1,310 @@
+{
+ "value": [
+  {
+   "activityDateTime": "2026-11-10T09:00:20.1234567Z",
+   "activityDisplayName": "Add device",
+   "result": "success",
+   "correlationId": "id-ana",
+   "initiatedBy": {
+    "user": null
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "id-ana",
+     "displayName": "GraphSpy-Device",
+     "modifiedProperties": [
+      {
+       "displayName": "DeviceOSVersion",
+       "oldValue": "[]",
+       "newValue": "[\"10.0.26100\"]"
+      }
+     ]
+    }
+   ],
+   "additionalDetails": []
+  },
+  {
+   "activityDateTime": "2026-11-10T09:00:20.1234567Z",
+   "activityDisplayName": "Register device",
+   "result": "success",
+   "correlationId": "id-ana",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "ana@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "",
+     "displayName": "GraphSpy-Device",
+     "modifiedProperties": [
+      {
+       "displayName": "DeviceOSVersion",
+       "oldValue": "[]",
+       "newValue": "[\"10.0.26100\"]"
+      }
+     ]
+    }
+   ],
+   "additionalDetails": []
+  },
+  {
+   "activityDateTime": "2026-11-10T09:00:23Z",
+   "activityDisplayName": "Add Windows Hello for Business credential",
+   "result": "success",
+   "correlationId": "",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "ana@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "User",
+     "id": null,
+     "userPrincipalName": "ana@example.com",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": []
+  },
+  {
+   "activityDateTime": "2026-11-10T09:10:00Z",
+   "activityDisplayName": "Update StsRefreshTokenValidFrom Timestamp",
+   "result": "success",
+   "correlationId": "",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "admin@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "User",
+     "id": null,
+     "userPrincipalName": "ana@example.com",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": []
+  },
+  {
+   "activityDateTime": "2026-11-11T10:00:00Z",
+   "activityDisplayName": "Add device",
+   "result": "success",
+   "correlationId": "id-ben",
+   "initiatedBy": {
+    "user": null
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "id-ben",
+     "displayName": "MH-00AA11BB22CC33DD",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": [
+    {
+     "key": "User-Agent",
+     "value": "python-requests/2.32.5"
+    }
+   ]
+  },
+  {
+   "activityDateTime": "2026-11-11T10:00:00Z",
+   "activityDisplayName": "Register device",
+   "result": "success",
+   "correlationId": "id-ben",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "ben@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "",
+     "displayName": "MH-00AA11BB22CC33DD",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": [
+    {
+     "key": "User-Agent",
+     "value": "python-requests/2.32.5"
+    }
+   ]
+  },
+  {
+   "activityDateTime": "2026-11-11T10:30:00Z",
+   "activityDisplayName": "Delete device",
+   "result": "success",
+   "correlationId": "",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "admin@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "id-ben",
+     "displayName": "MH-00AA11BB22CC33DD",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": []
+  },
+  {
+   "activityDateTime": "2026-11-11T10:31:00Z",
+   "activityDisplayName": "Update StsRefreshTokenValidFrom Timestamp",
+   "result": "success",
+   "correlationId": "",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "admin@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "User",
+     "id": null,
+     "userPrincipalName": "ben@example.com",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": []
+  },
+  {
+   "activityDateTime": "2026-11-11T11:00:00Z",
+   "activityDisplayName": "Add device",
+   "result": "success",
+   "correlationId": "id-cam",
+   "initiatedBy": {
+    "user": null
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "id-cam",
+     "displayName": "MH-00AA11BB22CC33DD",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": [
+    {
+     "key": "User-Agent",
+     "value": "python-requests/2.32.5"
+    }
+   ]
+  },
+  {
+   "activityDateTime": "2026-11-11T11:00:00Z",
+   "activityDisplayName": "Register device",
+   "result": "success",
+   "correlationId": "id-cam",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "cam@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "",
+     "displayName": "MH-00AA11BB22CC33DD",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": [
+    {
+     "key": "User-Agent",
+     "value": "python-requests/2.32.5"
+    }
+   ]
+  },
+  {
+   "activityDateTime": "2026-11-12T08:00:00Z",
+   "activityDisplayName": "Add device",
+   "result": "success",
+   "correlationId": "id-dee",
+   "initiatedBy": {
+    "user": null
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "id-dee",
+     "displayName": "LAPTOP-0042",
+     "modifiedProperties": [
+      {
+       "displayName": "DeviceOSVersion",
+       "oldValue": "[]",
+       "newValue": "[\"10.0.26100.4349\"]"
+      }
+     ]
+    }
+   ],
+   "additionalDetails": [
+    {
+     "key": "User-Agent",
+     "value": "Dsreg/10.0 (Windows 10.0.26100.4349)"
+    }
+   ]
+  },
+  {
+   "activityDateTime": "2026-11-12T08:00:00Z",
+   "activityDisplayName": "Register device",
+   "result": "success",
+   "correlationId": "id-dee",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "dee@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "Device",
+     "id": "",
+     "displayName": "LAPTOP-0042",
+     "modifiedProperties": [
+      {
+       "displayName": "DeviceOSVersion",
+       "oldValue": "[]",
+       "newValue": "[\"10.0.26100.4349\"]"
+      }
+     ]
+    }
+   ],
+   "additionalDetails": [
+    {
+     "key": "User-Agent",
+     "value": "Dsreg/10.0 (Windows 10.0.26100.4349)"
+    }
+   ]
+  },
+  {
+   "activityDateTime": "2026-11-12T08:01:00Z",
+   "activityDisplayName": "Add Windows Hello for Business credential",
+   "result": "success",
+   "correlationId": "",
+   "initiatedBy": {
+    "user": {
+     "userPrincipalName": "dee@example.com"
+    }
+   },
+   "targetResources": [
+    {
+     "type": "User",
+     "id": null,
+     "userPrincipalName": "dee@example.com",
+     "modifiedProperties": []
+    }
+   ],
+   "additionalDetails": []
+  }
+ ]
+}

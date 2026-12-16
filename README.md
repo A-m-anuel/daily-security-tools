@@ -6,6 +6,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 |---|---|---|---|---|
 | 001 | [ci-log-decode](tools/001-ci-log-decode/) | Log masking misses secrets that are printed in encoded form | CI/CD and secrets | 2026-12-15 |
 | 002 | [hidden-agent-text](tools/002-hidden-agent-text/) | Pages and files can carry instructions that only AI agents see | AI agent security | 2026-12-15 |
+| 003 | [entra-eviction-check](tools/003-entra-eviction-check/) | Rogue Entra ID devices stay signed in after sessions are revoked | Identity and OAuth | 2026-12-16 |
 
 ## Usage
 
