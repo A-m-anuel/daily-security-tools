@@ -9,6 +9,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 003 | [entra-eviction-check](tools/003-entra-eviction-check/) | Rogue Entra ID devices stay signed in after sessions are revoked | Identity and OAuth | 2026-12-16 |
 | 004 | [gc-token-trace](tools/004-gc-token-trace/) | Patching the Kubernetes garbage collector flaw does not show whether its token was already stolen | Kubernetes and detection | 2026-12-17 |
 | 005 | [p256-chain-check](tools/005-p256-chain-check/) | Chrome will reject certificate chains with a P-256 CA from March 2027, and the weak CA is often not in the files you hold | Certificates and PKI | 2026-12-19 |
+| 006 | [restore-link-check](tools/006-restore-link-check/) | Symlinks in an image can redirect host mounts when a container is restored, and patch checks do not look at images | Container security | 2026-12-20 |
 
 ## Usage
 
