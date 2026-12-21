@@ -1,0 +1,49 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "https://example.com/vex/1",
+  "author": "Example Security",
+  "timestamp": "2026-12-21T00:00:00Z",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2020-14343",
+        "aliases": [
+          "GHSA-8q59-q68h-6hv4"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/pyyaml"
+        }
+      ],
+      "status": "fixed"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-14343",
+        "aliases": [
+          "GHSA-8q59-q68h-6hv4"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:pypi/pyyaml@5.3.1"
+        }
+      ],
+      "status": "fixed"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2020-14343",
+        "aliases": []
+      },
+      "products": [
+        {
+          "@id": "pkg:deb/ubuntu/python3-yaml@5.3.1-1ubuntu0.1?upstream=pyyaml"
+        }
+      ],
+      "status": "fixed"
+    }
+  ]
+}

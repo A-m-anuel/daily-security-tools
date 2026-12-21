@@ -10,6 +10,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 004 | [gc-token-trace](tools/004-gc-token-trace/) | Patching the Kubernetes garbage collector flaw does not show whether its token was already stolen | Kubernetes and detection | 2026-12-17 |
 | 005 | [p256-chain-check](tools/005-p256-chain-check/) | Chrome will reject certificate chains with a P-256 CA from March 2027, and the weak CA is often not in the files you hold | Certificates and PKI | 2026-12-19 |
 | 006 | [restore-link-check](tools/006-restore-link-check/) | Symlinks in an image can redirect host mounts when a container is restored, and patch checks do not look at images | Container security | 2026-12-20 |
+| 007 | [vex-scope-check](tools/007-vex-scope-check/) | A VEX statement with a loose package URL silently hides real vulnerabilities, and one that is too strict does nothing | SBOM and VEX | 2026-12-21 |
 
 ## Usage
 
