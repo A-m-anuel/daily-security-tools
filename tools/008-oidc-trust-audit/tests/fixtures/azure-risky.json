@@ -1,0 +1,37 @@
+[
+  {
+    "name": "prod-env",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "subject": "repo:acme@1001/payments@2002:environment:production",
+    "audiences": [
+      "api://AzureADTokenExchange"
+    ]
+  },
+  {
+    "name": "wfx-ci-3",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "subject": "repo:evil-user/loot:ref:refs/heads/main",
+    "audiences": [
+      "api://AzureADTokenExchange"
+    ]
+  },
+  {
+    "name": "pr-builds",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "subject": "repo:acme@1001/payments@2002:pull-request",
+    "audiences": [
+      "api://AzureADTokenExchange"
+    ]
+  },
+  {
+    "name": "flex-all",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "audiences": [
+      "api://AzureADTokenExchange"
+    ],
+    "claimsMatchingExpression": {
+      "value": "claims['sub'] matches 'repo:acme/*'",
+      "languageVersion": 1
+    }
+  }
+]

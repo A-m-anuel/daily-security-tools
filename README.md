@@ -11,6 +11,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 005 | [p256-chain-check](tools/005-p256-chain-check/) | Chrome will reject certificate chains with a P-256 CA from March 2027, and the weak CA is often not in the files you hold | Certificates and PKI | 2026-12-19 |
 | 006 | [restore-link-check](tools/006-restore-link-check/) | Symlinks in an image can redirect host mounts when a container is restored, and patch checks do not look at images | Container security | 2026-12-20 |
 | 007 | [vex-scope-check](tools/007-vex-scope-check/) | A VEX statement with a loose package URL silently hides real vulnerabilities, and one that is too strict does nothing | SBOM and VEX | 2026-12-21 |
+| 008 | [oidc-trust-audit](tools/008-oidc-trust-audit/) | CI pipelines reach the cloud through OIDC trust that admits any repository or branch, and the wfx campaign planted backdoor trust there | Cloud identity and CI/CD | 2026-12-22 |
 
 ## Usage
 

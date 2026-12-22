@@ -1,0 +1,10 @@
+[
+  {
+    "name": "prod-env",
+    "issuer": "https://token.actions.githubusercontent.com",
+    "subject": "repo:acme@1001/payments@2002:environment:production",
+    "audiences": [
+      "api://AzureADTokenExchange"
+    ]
+  }
+]

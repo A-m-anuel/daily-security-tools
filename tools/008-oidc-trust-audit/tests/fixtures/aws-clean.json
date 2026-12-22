@@ -1,0 +1,65 @@
+{
+  "RoleDetailList": [
+    {
+      "RoleName": "deploy-prod",
+      "Arn": "arn:aws:iam::111122223333:role/deploy-prod",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Federated": "arn:aws:iam::111122223333:oidc-provider/token.actions.githubusercontent.com"
+            },
+            "Action": "sts:AssumeRoleWithWebIdentity",
+            "Condition": {
+              "StringEquals": {
+                "token.actions.githubusercontent.com:aud": "sts.amazonaws.com",
+                "token.actions.githubusercontent.com:sub": "repo:acme@1001/payments@2002:environment:production"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "RoleName": "gitlab-deploy",
+      "Arn": "arn:aws:iam::111122223333:role/gitlab-deploy",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Federated": "arn:aws:iam::111122223333:oidc-provider/gitlab.com"
+            },
+            "Action": "sts:AssumeRoleWithWebIdentity",
+            "Condition": {
+              "StringEquals": {
+                "gitlab.com:aud": "sts.amazonaws.com",
+                "gitlab.com:sub": "project_path:acme/infra:ref_type:branch:ref:main",
+                "gitlab.com:project_id": "67890"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "RoleName": "ecs-task",
+      "Arn": "arn:aws:iam::111122223333:role/ecs-task",
+      "AssumeRolePolicyDocument": {
+        "Version": "2012-10-17",
+        "Statement": [
+          {
+            "Effect": "Allow",
+            "Principal": {
+              "Service": "ecs-tasks.amazonaws.com"
+            },
+            "Action": "sts:AssumeRole"
+          }
+        ]
+      }
+    }
+  ]
+}
