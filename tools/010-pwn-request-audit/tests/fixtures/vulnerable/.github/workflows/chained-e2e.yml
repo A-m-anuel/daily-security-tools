@@ -1,0 +1,36 @@
+# Synthetic: workflow_run job that reads the PR's SHA from an artifact and runs its npm script.
+name: Chained E2E
+on:
+  workflow_run:
+    workflows: [Trigger E2E]
+    types: [completed]
+jobs:
+  parse_run_context:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.ctx.outputs.sha }}
+      repository: ${{ steps.ctx.outputs.repository }}
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          name: run-context
+          path: ctx
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - id: ctx
+        run: |
+          echo "sha=$(cat ctx/sha)" >> "$GITHUB_OUTPUT"
+          echo "repository=$(cat ctx/repo)" >> "$GITHUB_OUTPUT"
+  evals:
+    needs: parse_run_context
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ needs.parse_run_context.outputs.sha }}
+          repository: ${{ needs.parse_run_context.outputs.repository }}
+          persist-credentials: false
+      - run: npm ci
+      - run: npm run test:evals
+        env:
+          EXAMPLE_API_KEY: ${{ secrets.EXAMPLE_API_KEY }}

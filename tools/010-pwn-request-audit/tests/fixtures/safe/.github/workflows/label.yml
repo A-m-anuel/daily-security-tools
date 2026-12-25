@@ -1,0 +1,17 @@
+# Safe: pull_request_target that never checks out or runs PR code.
+name: Label
+on:
+  pull_request_target:
+    types: [opened]
+permissions:
+  pull-requests: write
+jobs:
+  label:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/labeler@v6
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+      - run: echo "Labelled PR $PR_TITLE"
+        env:
+          PR_TITLE: ${{ github.event.pull_request.title }}

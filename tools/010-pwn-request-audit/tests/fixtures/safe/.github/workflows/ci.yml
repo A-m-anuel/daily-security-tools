@@ -1,0 +1,12 @@
+# Safe: fork code runs under pull_request, which has no secrets and a read-only token.
+name: CI
+on:
+  pull_request:
+  push:
+    branches: [main]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm ci && npm test

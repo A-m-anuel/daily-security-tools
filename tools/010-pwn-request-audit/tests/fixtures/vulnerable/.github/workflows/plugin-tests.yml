@@ -1,0 +1,23 @@
+# Synthetic: gate on the run title, then check out the fork head with the protection turned off.
+name: Plugin tests
+on:
+  workflow_run:
+    workflows: [Gate]
+    types: [completed]
+jobs:
+  plugin:
+    if: startsWith(github.event.workflow_run.display_title, 'Ready')
+    runs-on: [self-hosted, gpu]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          repository: ${{ github.event.workflow_run.head_repository.full_name }}
+          ref: ${{ github.event.workflow_run.head_sha }}
+          allow-unsafe-pr-checkout: true
+      - uses: actions/checkout@v7
+        with:
+          repository: example-org/private-plugin
+          token: ${{ secrets.EXAMPLE_PLUGIN_READ_TOKEN }}
+          path: plugin
+      - run: uv pip install -e .
+      - run: echo "Testing ${{ github.event.workflow_run.head_branch }}"

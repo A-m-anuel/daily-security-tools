@@ -1,0 +1,16 @@
+# Synthetic: pull_request_target runs an AI agent on the PR head for anyone.
+name: Agent review
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - uses: example/ai-agent-action@v1
+        with:
+          api_key: ${{ secrets.EXAMPLE_AGENT_KEY }}
+          allowed_non_write_users: '*'

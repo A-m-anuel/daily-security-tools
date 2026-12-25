@@ -1,0 +1,20 @@
+# Synthetic: issue_comment fetches the PR in a script and dumps every secret.
+name: Run on comment
+on:
+  issue_comment:
+    types: [created]
+jobs:
+  build:
+    if: contains(github.event.comment.body, '/build')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          gh pr checkout ${{ github.event.issue.number }}
+          make test
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ALL: ${{ toJSON(secrets) }}
+  deploy-preview:
+    uses: ./.github/workflows/reusable-deploy.yml
+    secrets: inherit

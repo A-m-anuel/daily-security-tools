@@ -13,6 +13,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 007 | [vex-scope-check](tools/007-vex-scope-check/) | A VEX statement with a loose package URL silently hides real vulnerabilities, and one that is too strict does nothing | SBOM and VEX | 2026-12-21 |
 | 008 | [oidc-trust-audit](tools/008-oidc-trust-audit/) | CI pipelines reach the cloud through OIDC trust that admits any repository or branch, and the wfx campaign planted backdoor trust there | Cloud identity and CI/CD | 2026-12-22 |
 | 009 | [pth-hook-audit](tools/009-pth-hook-audit/) | PyPI malware leaves `.pth` startup hooks that keep running after the package is removed, and checkers that start the infected Python run them too | Software supply chain | 2026-12-23 |
+| 010 | [pwn-request-audit](tools/010-pwn-request-audit/) | GitHub now blocks `pull_request_target` by default, but `workflow_run` and `issue_comment` jobs still run fork code with secrets, as in the December 2026 Gemini CLI and Genesis attacks | CI/CD pipeline security | 2026-12-25 |
 
 ## Usage
 

@@ -1,0 +1,19 @@
+# Synthetic: workflow_run downloads an artifact straight into the workspace and runs a script.
+name: Report
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v5
+        with:
+          name: results
+          run-id: ${{ github.event.workflow_run.id }}
+          github-token: ${{ github.token }}
+      - run: ./scripts/post-report.sh
+        env:
+          REPORT_TOKEN: ${{ secrets.EXAMPLE_REPORT_TOKEN }}
