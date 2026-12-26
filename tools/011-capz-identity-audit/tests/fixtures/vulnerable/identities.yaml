@@ -1,0 +1,53 @@
+# Synthetic export: kubectl get azureclusteridentities -A -o yaml
+apiVersion: v1
+kind: List
+items:
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: AzureClusterIdentity
+    metadata: {name: platform-sp, namespace: capz-system}
+    spec:
+      type: ServicePrincipal
+      tenantID: 00000000-0000-0000-0000-000000000000
+      clientID: 11111111-1111-1111-1111-111111111111
+      clientSecret: {name: platform-sp-secret, namespace: capz-system}
+      allowedNamespaces:
+        list: [team-a]
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: AzureClusterIdentity
+    metadata: {name: tenant-cert, namespace: team-b}
+    spec:
+      type: ServicePrincipalCertificate
+      tenantID: 00000000-0000-0000-0000-000000000000
+      clientID: 22222222-2222-2222-2222-222222222222
+      certPath: /var/run/secrets/kubernetes.io/serviceaccount/token
+      allowedNamespaces:
+        list: [team-b]
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: AzureClusterIdentity
+    metadata: {name: borrowed-secret, namespace: team-b}
+    spec:
+      type: ServicePrincipal
+      tenantID: 00000000-0000-0000-0000-000000000000
+      clientID: 11111111-1111-1111-1111-111111111111
+      clientSecret: {name: platform-sp-secret, namespace: capz-system}
+      allowedNamespaces:
+        list: [team-b]
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: AzureClusterIdentity
+    metadata: {name: fpa-one, namespace: capz-system}
+    spec:
+      type: UserAssignedIdentityCredential
+      tenantID: 00000000-0000-0000-0000-000000000000
+      clientID: 33333333-3333-3333-3333-333333333333
+      userAssignedIdentityCredentialsPath: /etc/capz/identity-credentials/one.json
+      allowedNamespaces:
+        list: [team-a]
+  - apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: AzureClusterIdentity
+    metadata: {name: fpa-two, namespace: capz-system}
+    spec:
+      type: UserAssignedIdentityCredential
+      tenantID: 00000000-0000-0000-0000-000000000000
+      clientID: 44444444-4444-4444-4444-444444444444
+      userAssignedIdentityCredentialsPath: /etc/capz/identity-credentials/two.json
+      allowedNamespaces: {}

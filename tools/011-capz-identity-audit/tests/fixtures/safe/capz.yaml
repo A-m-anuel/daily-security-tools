@@ -1,0 +1,58 @@
+# Synthetic, patched and tidy setup
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: capz-controller-manager, namespace: capz-system}
+spec:
+  template:
+    spec:
+      containers:
+        - name: manager
+          image: registry.k8s.io/cluster-api-azure/cluster-api-azure-controller:v1.28.2
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureClusterIdentity
+metadata: {name: team-a-wi, namespace: capz-system}
+spec:
+  type: WorkloadIdentity
+  tenantID: 00000000-0000-0000-0000-000000000000
+  clientID: 55555555-5555-5555-5555-555555555555
+  allowedNamespaces:
+    list: [team-a]
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureClusterIdentity
+metadata: {name: team-d-sp, namespace: team-d}
+spec:
+  type: ServicePrincipal
+  tenantID: 00000000-0000-0000-0000-000000000000
+  clientID: 66666666-6666-6666-6666-666666666666
+  clientSecret: {name: team-d-sp-secret, namespace: team-d}
+  allowedNamespaces:
+    selector:
+      matchLabels: {capz-tenant: team-d}
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: team-d
+  labels: {capz-tenant: team-d}
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureCluster
+metadata: {name: a-cluster, namespace: team-a}
+spec:
+  identityRef: {kind: AzureClusterIdentity, name: team-a-wi, namespace: capz-system}
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureCluster
+metadata: {name: d-cluster, namespace: team-d}
+spec:
+  identityRef: {kind: AzureClusterIdentity, name: team-d-sp}
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata: {name: tenant-viewer}
+rules:
+  - apiGroups: [infrastructure.cluster.x-k8s.io]
+    resources: [azureclusteridentities]
+    verbs: [get, list, watch]

@@ -1,0 +1,15 @@
+# Synthetic export: kubectl get deploy -n capz-system capz-controller-manager -o yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: capz-controller-manager
+  namespace: capz-system
+spec:
+  template:
+    spec:
+      containers:
+        - name: manager
+          image: registry.k8s.io/cluster-api-azure/cluster-api-azure-controller:v1.27.1
+          args:
+            - --identity-cert-path-allowed-dirs=/etc/capz/identity-certs
+            - --identity-credentials-path-allowed-dirs=/etc/capz/identity-credentials

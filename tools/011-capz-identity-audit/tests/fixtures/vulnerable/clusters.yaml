@@ -1,0 +1,34 @@
+# Synthetic export of clusters and namespaces
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: team-c
+  labels: {tenant: c}
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureCluster
+metadata: {name: b-cluster, namespace: team-b}
+spec:
+  identityRef:
+    apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+    kind: AzureClusterIdentity
+    name: platform-sp
+    namespace: capz-system
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureManagedControlPlane
+metadata: {name: a-aks, namespace: team-a}
+spec:
+  identityRef:
+    kind: AzureClusterIdentity
+    name: platform-sp
+    namespace: capz-system
+---
+apiVersion: infrastructure.cluster.x-k8s.io/v1beta1
+kind: AzureCluster
+metadata: {name: c-cluster, namespace: team-c}
+spec:
+  identityRef:
+    kind: AzureClusterIdentity
+    name: missing-identity
+    namespace: capz-system
