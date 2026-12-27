@@ -1,0 +1,5 @@
+ls
+npx skills add vercel-labs/agent-skills
+npx skills add https://react-perf-kit.surge.sh
+npx skills add glade2059/godotgdscript-kit
+git status

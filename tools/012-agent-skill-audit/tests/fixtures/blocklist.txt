@@ -1,0 +1,2 @@
+# synthetic blocklist for tests
+glade2059/godotgdscript-kit

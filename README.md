@@ -15,6 +15,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 009 | [pth-hook-audit](tools/009-pth-hook-audit/) | PyPI malware leaves `.pth` startup hooks that keep running after the package is removed, and checkers that start the infected Python run them too | Software supply chain | 2026-12-23 |
 | 010 | [pwn-request-audit](tools/010-pwn-request-audit/) | GitHub now blocks `pull_request_target` by default, but `workflow_run` and `issue_comment` jobs still run fork code with secrets, as in the December 2026 Gemini CLI and Genesis attacks | CI/CD pipeline security | 2026-12-25 |
 | 011 | [capz-identity-audit](tools/011-capz-identity-audit/) | Four December 2026 CAPZ flaws let tenants borrow Azure credentials through `AzureClusterIdentity` fields, and upgrading does not show which identities already do | Kubernetes and Azure identity | 2026-12-26 |
+| 012 | [agent-skill-audit](tools/012-agent-skill-audit/) | About 10,000 fake skills.sh agent skills (LeaderboardCoup, December 2026) told agents to run hidden loaders on install, and delisting does not remove copies already on disk | AI agent supply chain | 2026-12-27 |
 
 ## Usage
 
