@@ -1,0 +1,6 @@
+plan:
+  image: hashicorp/terraform:1.14.3
+  script:
+    # terraform init -upgrade   (commented out on purpose; must not be flagged)
+    - terraform init -input=false -lockfile=readonly
+    - terraform plan -out=plan.tfplan
