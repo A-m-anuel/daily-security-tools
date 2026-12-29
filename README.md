@@ -17,6 +17,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 011 | [capz-identity-audit](tools/011-capz-identity-audit/) | Four December 2026 CAPZ flaws let tenants borrow Azure credentials through `AzureClusterIdentity` fields, and upgrading does not show which identities already do | Kubernetes and Azure identity | 2026-12-26 |
 | 012 | [agent-skill-audit](tools/012-agent-skill-audit/) | About 10,000 fake skills.sh agent skills (LeaderboardCoup, December 2026) told agents to run hidden loaders on install, and delisting does not remove copies already on disk | AI agent supply chain | 2026-12-27 |
 | 013 | [tf-lock-audit](tools/013-tf-lock-audit/) | After the December 2026 HashiCorp CI breach (HCSEC-2026-64) exposed release-signing credentials, the advice is to pin providers with lock files, but many repositories have no committed lock, run `init -upgrade` in CI or leave modules unpinned | Infrastructure as code supply chain | 2026-12-28 |
+| 014 | [mt-exposure-check](tools/014-mt-exposure-check/) | Movable Type's exploited `mt-wizard.cgi` RCE (CVE-2026-125615) and the December 2026 Data API flaws are in CISA KEV, but upgrading does not find leftover setup scripts in other web roots or show whether they were already called | Web application exposure and log detection | 2026-12-29 |
 
 ## Usage
 

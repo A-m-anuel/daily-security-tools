@@ -1,0 +1,9 @@
+198.51.100.7 - - [24/Dec/2026:03:12:09 +0000] "GET /cgi-bin/mt/mt-wizard.cgi HTTP/1.1" 200 5120 "-" "python-requests/2.32"
+198.51.100.7 - - [24/Dec/2026:03:12:11 +0000] "POST /cgi-bin/mt/mt-wizard.cgi HTTP/1.1" 200 812 "-" "python-requests/2.32"
+203.0.113.40 - - [24/Dec/2026:05:01:44 +0000] "GET /mt/mt-wizard.cgi?__mode=configure HTTP/1.1" 404 196 "-" "Mozilla/5.0"
+203.0.113.41 - - [24/Dec/2026:05:02:01 +0000] "GET /cgi-bin/mt/mt-upgrade.cgi HTTP/1.1" 200 2048 "-" "curl/8.5"
+192.0.2.10 - - [24/Dec/2026:06:00:00 +0000] "GET /cgi-bin/mt/mt-data-api.cgi/v6/sites/1/entries HTTP/1.1" 200 9000 "-" "Mozilla/5.0"
+192.0.2.10 - - [24/Dec/2026:06:00:05 +0000] "GET /cgi-bin/mt/mt-data-api.cgi/v6/sites/1/entries?limit=500 HTTP/1.1" 200 9000 "-" "Mozilla/5.0"
+10.0.0.5 - - [24/Dec/2026:07:00:00 +0000] "GET /cgi-bin/mt/mt-wizard.cgi HTTP/1.1" 200 5120 "-" "admin-browser"
+192.0.2.55 - - [24/Dec/2026:08:00:00 +0000] "GET /index.html HTTP/1.1" 200 1024 "-" "Mozilla/5.0"
+not a log line
