@@ -1,0 +1,8 @@
+download_url: https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/example-netkit-2.3.1.tar.gz
+format_version: 1.0.0
+name: netkit
+namespace: example
+server: https://galaxy.ansible.com/api/
+signatures: []
+version: 2.3.1
+version_url: /api/v3/collections/example/netkit/versions/2.3.1/

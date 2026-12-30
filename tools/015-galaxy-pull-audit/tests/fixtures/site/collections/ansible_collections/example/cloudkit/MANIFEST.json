@@ -1,0 +1,21 @@
+{
+  "collection_info": {
+    "namespace": "example",
+    "name": "cloudkit",
+    "version": "5.0.2",
+    "authors": [
+      "Test Author"
+    ],
+    "license": [
+      "MIT"
+    ]
+  },
+  "file_manifest_file": {
+    "name": "FILES.json",
+    "ftype": "file",
+    "chksum_type": "sha256",
+    "chksum_sha256": "d51c60ff0c65263c32d20c6850907e9c37675714e3c36f83dde0c7a3d86e428c",
+    "format": 1
+  },
+  "format": 1
+}

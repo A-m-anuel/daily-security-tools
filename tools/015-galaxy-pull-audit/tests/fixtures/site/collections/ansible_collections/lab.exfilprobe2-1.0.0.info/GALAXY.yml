@@ -1,0 +1,8 @@
+download_url: https://galaxy.ansible.com/api/v3/plugin/ansible/content/published/collections/artifacts/lab-exfilprobe2-1.0.0.tar.gz
+format_version: 1.0.0
+name: exfilprobe2
+namespace: lab
+server: https://galaxy.ansible.com/api/
+signatures: []
+version: 1.0.0
+version_url: /api/v3/collections/lab/exfilprobe2/versions/1.0.0/

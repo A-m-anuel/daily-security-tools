@@ -1,0 +1,21 @@
+{
+  "collection_info": {
+    "namespace": "example",
+    "name": "netkit",
+    "version": "2.3.1",
+    "authors": [
+      "Test Author"
+    ],
+    "license": [
+      "MIT"
+    ]
+  },
+  "file_manifest_file": {
+    "name": "FILES.json",
+    "ftype": "file",
+    "chksum_type": "sha256",
+    "chksum_sha256": "cde94584d75f7aa6360c1afbab79ed9f3b7754942942e0087b1dd3a82e39fcd5",
+    "format": 1
+  },
+  "format": 1
+}

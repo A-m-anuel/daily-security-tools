@@ -1,0 +1,17 @@
+---
+collections:
+  - name: example.netkit
+    version: 2.3.1
+  - name: example.cloudkit
+  - name: example.dbkit
+    version: '>=1.0.0,<2.0.0'
+  - name: https://git.example.invalid/acme/storekit.git
+    type: git
+    version: main
+  - name: https://git.example.invalid/acme/safekit.git
+    type: git
+    version: 0123456789abcdef0123456789abcdef01234567
+roles:
+  - src: acme.webserver
+  - src: https://git.example.invalid/acme/ntp.git
+    version: v3

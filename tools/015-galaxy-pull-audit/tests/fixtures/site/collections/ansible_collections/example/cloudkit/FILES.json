@@ -1,0 +1,26 @@
+{
+  "files": [
+    {
+      "name": ".",
+      "ftype": "dir",
+      "chksum_type": null,
+      "chksum_sha256": null,
+      "format": 1
+    },
+    {
+      "name": "plugins/module_utils/client.py",
+      "ftype": "file",
+      "chksum_type": "sha256",
+      "chksum_sha256": "ffbd6617f1203697e65b8b4f65e6351034cffa0208ed4ee571333c227c1cdbe0",
+      "format": 1
+    },
+    {
+      "name": "plugins/modules/vm_info.py",
+      "ftype": "file",
+      "chksum_type": "sha256",
+      "chksum_sha256": "16192f25646932cccb5a885d517b9dff2cae93b04720d055b16ca72cca433c20",
+      "format": 1
+    }
+  ],
+  "format": 1
+}
