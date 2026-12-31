@@ -1,0 +1,12 @@
+version: 2.1
+jobs:
+  publish:
+    docker:
+      - image: cimg/node:24.11
+    resource_class: acme/build-runners
+    steps:
+      - checkout
+      - run: npm ci
+      - run:
+          name: publish
+          command: npm publish

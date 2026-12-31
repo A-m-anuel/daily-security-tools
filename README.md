@@ -19,6 +19,7 @@ Small, focused defensive security tools, one per day. Each one targets a current
 | 013 | [tf-lock-audit](tools/013-tf-lock-audit/) | After the December 2026 HashiCorp CI breach (HCSEC-2026-64) exposed release-signing credentials, the advice is to pin providers with lock files, but many repositories have no committed lock, run `init -upgrade` in CI or leave modules unpinned | Infrastructure as code supply chain | 2026-12-28 |
 | 014 | [mt-exposure-check](tools/014-mt-exposure-check/) | Movable Type's exploited `mt-wizard.cgi` RCE (CVE-2026-125615) and the December 2026 Data API flaws are in CISA KEV, but upgrading does not find leftover setup scripts in other web roots or show whether they were already called | Web application exposure and log detection | 2026-12-29 |
 | 015 | [galaxy-pull-audit](tools/015-galaxy-pull-audit/) | Attackers ran code on Ansible Galaxy's import workers from 7 to 26 December 2026, and `ansible-galaxy collection verify` checks collections against that same server, so nothing shows which installed collections and roles came from the window or whether they still match the publisher's code | Configuration management supply chain | 2026-12-30 |
+| 016 | [npm-publish-audit](tools/016-npm-publish-audit/) | npm is ending direct publish for bypass-2FA tokens in early 2027, and the trusted publishing that replaces it fails on self-hosted runners, a missing `id-token: write` or OIDC audience, old Node or npm, or a `repository.url` that does not match | CI/CD and package publishing | 2026-12-31 |
 
 ## Usage
 

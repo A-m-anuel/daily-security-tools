@@ -1,0 +1,11 @@
+publish:
+  image: node:24
+  id_tokens:
+    NPM_ID_TOKEN:
+      aud: "npm:registry.npmjs.org"
+    SIGSTORE_ID_TOKEN:
+      aud: sigstore
+  script:
+    - npm install -g npm@latest
+    - npm ci
+    - npm publish

@@ -1,0 +1,7 @@
+name: call-release
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  release:
+    uses: ./.github/workflows/reusable-publish.yml

@@ -1,0 +1,20 @@
+stages: [test, release]
+variables:
+  NPM_TOKEN: $NPM_PUBLISH_SECRET
+publish-npm:
+  stage: release
+  image: node:22.12
+  tags: [docker-internal]
+  script:
+    - echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" > .npmrc
+    - npm ci
+    - npm publish
+publish-oidc-wrong-aud:
+  stage: release
+  image: node:24
+  id_tokens:
+    NPM_ID_TOKEN:
+      aud: https://gitlab.com
+  script:
+    - npm install -g npm@11.4.0
+    - npm publish
